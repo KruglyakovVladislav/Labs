@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "Каркассон", "category": "семейные", "amount": 4, "completed": true},
+  {"id": 2, "title": "Колонизаторы", "category": "стратегии", "amount": 4, "completed": true},
+  {"id": 3, "title": "Пандемия", "category": "кооперативные", "amount": 3, "completed": false},
+  {"id": 4, "title": "Диксит", "category": "семейные", "amount": 5, "completed": false}
+]
